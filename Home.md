@@ -7,3 +7,4 @@ Problems that came up:
 4. How to ensure the quality of the food?
 5. Who provides the containers and transport?
 6. Where to refrigerate the food and when?
+7. Lack of containers while travelling??
