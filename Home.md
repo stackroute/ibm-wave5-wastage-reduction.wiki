@@ -11,3 +11,4 @@ Problems that came up:
 5. Who provides the containers and transport?
 6. Where to refrigerate the food and when?
 7. Lack of containers while travelling??
+8. How to let the receiver knows who the donor for the food that they consumed is?
