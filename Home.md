@@ -1,4 +1,7 @@
-Welcome to the ibm-wave5-wastage-reduction wiki!
+People who use the application:
+1. Donor - Restaurants, Institutions, Catering, Social Functions.
+2. Receiver - Charity, Needy Households.
+3. NGO
 
 Problems that came up:
 1. How to manage the different pop-up times for availability of food for restaurants?
