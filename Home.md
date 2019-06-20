@@ -13,14 +13,3 @@ Problems that came up:
 7. Lack of containers while travelling??
 8. How to let the receiver knows who the donor for the food that they consumed is?
 
-Data Models:
-1. Restaurant 
-2. Charity
-3. Delivery Boy
-4. Admin
-5. Registration
-6. JWT Authentication
-7. Address
-8. Certificate
-
-
