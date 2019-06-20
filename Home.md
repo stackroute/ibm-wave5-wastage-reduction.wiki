@@ -1,4 +1,4 @@
-People who use the application:
+Actors who use the application:
 1. Donor - Restaurants, Institutions, Catering, Social Functions.
 2. Receiver - Charity, Needy Households.
 3. NGO
