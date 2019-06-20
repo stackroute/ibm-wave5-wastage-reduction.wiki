@@ -42,6 +42,27 @@ JWT Authentication
     password:String
 }
 
+Logs
+Restaurant
+{
+    date:Date
+    time:Time
+    available:int
+    required:int
+    status:String
+    rating:String
+}
+
+charity
+{
+    date:Date
+    time:Time
+    required:int
+    received:int
+    rating:String
+}
+
+
 Address
 {
     line1:String
