@@ -52,4 +52,5 @@ Address
 Certificate
 {
     certificateNo:String
+    image:image
 }
