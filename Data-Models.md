@@ -1,6 +1,6 @@
 Data Models:
 
-1. Restaurant 
+Restaurant 
 {
     restaurantId:String
     username:String
@@ -11,7 +11,7 @@ Data Models:
     address:String
 }
 
-2. Charity
+Charity
 {
     charityId:String
     username:String
@@ -21,15 +21,15 @@ Data Models:
     phoneNo:int
     address:String
 }
-3. Delivery Boy
-4. Admin
-5. Registration
-6. JWT Authentication
+Delivery Boy
+Admin
+Registration
+JWT Authentication
 {
     id:String
     username:String
     password:String
 }
 
-7. Address
-8. Certificate
+Address
+Certificate
