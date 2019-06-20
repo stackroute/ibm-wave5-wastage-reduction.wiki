@@ -1,5 +1,6 @@
 Data Models:
 
+Registration
 Restaurant 
 {
     restaurantId:String
@@ -34,8 +35,6 @@ Delivery Boy
     password:String
 }
 
-Admin
-Registration
 JWT Authentication
 {
     id:String
@@ -44,4 +43,13 @@ JWT Authentication
 }
 
 Address
+{
+    line1:String
+    line2:String
+    pincode:int
+}
+
 Certificate
+{
+    certificateNo:String
+}
