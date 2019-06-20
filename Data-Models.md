@@ -21,7 +21,19 @@ Charity
     phoneNo:int
     address:String
 }
+
 Delivery Boy
+{
+    name:String
+    address:String
+    age:int
+    phoneNo:int
+    languagesKnown:String
+    licenceNo:String
+    username:String
+    password:String
+}
+
 Admin
 Registration
 JWT Authentication
